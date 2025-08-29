@@ -1,0 +1,126 @@
+/* style.css */
+/* Existing body style (likely from your previous work) */
+body.page {
+    font-family: Arial, sans-serif;
+    margin: 2rem;
+    background-color: #f8f8f8;
+    color: #333;
+}
+
+/* 2. Skip to Main Link: Hide it by default, show it on focus for accessibility */
+a[href="#main"] {
+    position: absolute;
+    top: -3em;
+    left: 0;
+    background-color: #333;
+    color: white;
+    padding: 0.5em;
+    text-decoration: none;
+    font-weight: bold;
+}
+a[href="#main"]:focus {
+    top: 0;
+}
+
+/* Navigation Styles */
+nav {
+    background-color: #4a6b2d; /* A deep green, common in mountain themes */
+    padding: 1rem 0;
+    margin: 1rem 0;
+    text-align: center;
+    width: 80%; /* 4. Set nav width to 80% */
+}
+
+nav ul {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+/* 3. Comment out the old li styling */
+/*
+nav li {
+    display: inline;
+    margin: 0 1em;
+}
+*/
+
+/* 4. New li styling using inline-block */
+nav li {
+    display: inline-block; /* Makes list items sit side-by-side */
+    margin: 0 1.5em;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 0.5em 1em;
+}
+
+nav a:hover,
+nav a.current {
+    background-color: #2d401f; /* A darker green for hover/current state */
+    border-radius: 4px;
+}
+
+/* 5. Style only the image in the nav (if you had one) */
+nav img {
+    width: 10%;
+    height: auto;
+    vertical-align: middle; /* Aligns image nicely with text links if needed */
+}
+
+/* Main Content Styles */
+main {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+h1 {
+    color: #2d401f;
+    border-bottom: 2px solid #4a6b2d;
+    padding-bottom: 0.5rem;
+}
+
+/* 6. & 8. Style the grid class */
+.grid {
+    display: grid;
+    /* Create two columns, each approximately 40% of the container */
+    grid-template-columns: 40% 40%;
+    /* Space the columns out, placing the extra space in the center (justify-content) and between rows (row-gap) */
+    justify-content: space-between; /* 8. Places space between the columns */
+    align-items: start; /* 8. Aligns items to the top of their grid area */
+    row-gap: 1.5rem; /* 8. Adds space between rows */
+}
+
+/* 7. Style only the images in the grid class */
+.grid img {
+    width: 100%; /* Makes the image fill the width of its grid cell */
+    height: auto; /* Maintains the image's aspect ratio */
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+/* 9. Style the flex class (for future use, e.g., on zahle.html) */
+.flex {
+    display: flex;
+    flex-wrap: wrap; /* Allows items to wrap onto multiple lines */
+    justify-content: space-around; /* Distributes items with space around them */
+    gap: 1rem; /* Adds space between items */
+}
+
+/* 7. Ensure flex images are not affected by the .grid img rule */
+.flex img {
+    width: auto; /* Or a specific value like 30% */
+    /* Other specific styles for flex images */
+}
+
+footer {
+    text-align: center;
+    margin-top: 2rem;
+    color: #666;
+    font-size: 0.9em;
+}
